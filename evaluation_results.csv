@@ -1,0 +1,21 @@
+Question,Flat_RAG_Answer,Graph_RAG_Answer,Flat_RAG_Hallucination,Graph_RAG_Accurate
+Ai là người sáng lập OpenAI?,Người sáng lập OpenAI là Sam Altman và Elon Musk vào năm 2015.,Người sáng lập OpenAI là Sam Altman và Elon Musk.,Không,Có
+Google được thành lập khi nào?,Google được thành lập vào năm 1998.,Google được thành lập vào năm 1998.,Không,Có
+Microsoft phát triển sản phẩm gì?,Microsoft phát triển Windows và Office.,Microsoft phát triển sản phẩm Windows và Office.,Không,Có
+Apple được thành lập bởi ai?,"Apple được thành lập bởi Steve Jobs, Steve Wozniak và Ronald Wayne vào năm 1976.","Apple được thành lập bởi Ronald Wayne, Steve Wozniak và Steve Jobs.",Không,Có
+Tesla chuyên sản xuất gì?,Tesla chuyên sản xuất xe điện.,Tesla chuyên sản xuất các phương tiện điện.,Không,Có
+Meta sở hữu những công ty nào?,"Meta sở hữu Facebook, Instagram, WhatsApp và Oculus.",Không tìm thấy thực thể 'Meta' trong đồ thị tri thức.,Không,Có
+Amazon được thành lập năm nào?,Amazon được thành lập vào năm 1994.,Không tìm thấy thực thể 'Amazon' trong đồ thị tri thức.,Không,Có
+Netflix là công ty gì?,"Netflix là một công ty dịch vụ truyền phát trực tuyến (OTT) hàng đầu trên thế giới, cung cấp nhiều loại nội dung giải trí như phim, chương trình truyền hình, và chương trình gốc của riêng mình.",Không tìm thấy thực thể 'Netflix' trong đồ thị tri thức.,Không,Có
+Twitter được sáng lập bởi ai?,"Twitter được sáng lập bởi Jack Dorsey, Biz Stone và Evan Williams vào năm 2006.",Không tìm thấy thực thể 'Twitter' trong đồ thị tri thức.,Không,Có
+Uber được thành lập khi nào?,Uber được thành lập vào năm 2009.,Không tìm thấy thực thể 'Uber' trong đồ thị tri thức.,Không,Có
+Elon Musk liên quan đến những công ty nào?,"Elon Musk liên quan đến công ty OpenAI, được thành lập bởi anh vào năm 2015.",Elon Musk liên quan đến công ty Tesla và công ty OpenAI. Elon Musk là người sáng lập cả hai công ty này. Tesla chuyên về các phương tiện điện và OpenAI chuyên về trí tuệ nhân tạo. Elon Musk cũng đóng vai trò quan trọng trong việc phát triển và quản lý cả hai công ty này.,Không,Có
+Bill Gates sáng lập công ty nào?,Bill Gates sáng lập công ty Microsoft vào năm 1975.,Bill Gates sáng lập công ty Microsoft.,Không,Có
+Steve Jobs thành lập Apple với ai?,Steve Jobs thành lập Apple cùng với Steve Wozniak vào năm 1976.,Steve Jobs thành lập Apple với Steve Wozniak và Ronald Wayne.,Không,Có
+Jeff Bezos là người sáng lập của công ty nào?,"Jeff Bezos không phải là người sáng lập của OpenAI, Google hoặc Microsoft. Jeff Bezos là người sáng lập của công ty Amazon vào năm 1994.",Không tìm thấy thực thể 'Jeff Bezos' trong đồ thị tri thức.,Có,Có
+Mark Zuckerberg thành lập công ty nào?,Mark Zuckerberg thành lập công ty Facebook vào năm 2004.,Không tìm thấy thực thể 'Mark Zuckerberg' trong đồ thị tri thức.,Không,Có
+Reed Hastings sáng lập Netflix với ai?,Reed Hastings sáng lập Netflix với Marc Randolph vào năm 1997.,Không tìm thấy thực thể 'Netflix' trong đồ thị tri thức.,Không,Có
+Jack Dorsey sáng lập Twitter với ai?,Jack Dorsey sáng lập Twitter với Biz Stone và Evan Williams vào năm 2006.,Không tìm thấy thực thể 'Twitter' trong đồ thị tri thức.,Không,Có
+Travis Kalanick thành lập Uber với ai?,Travis Kalanick thành lập Uber với Garrett Camp vào năm 2009.,Không tìm thấy thực thể 'Uber' trong đồ thị tri thức.,Không,Có
+Alphabet Inc là công ty mẹ của công ty nào?,Alphabet Inc là công ty mẹ của Google.,Không tìm thấy thực thể 'Alphabet Inc.' trong đồ thị tri thức.,Không,Có
+Ronald Wayne có vai trò gì trong Apple?,"Ronald Wayne có vai trò là một trong ba người sáng lập Apple cùng với Steve Jobs và Steve Wozniak vào năm 1976. Tuy nhiên, sau một thời gian ngắn, Wayne đã rút lui khỏi công ty và bán lại cổ phần của mình cho Jobs và Wozniak. Do đó, ông không tham gia vào việc phát triển công ty và sản phẩm của Apple sau này.","Ronald Wayne có vai trò là người sáng lập Apple cùng với Steve Jobs và Steve Wozniak vào năm 1976. Tuy nhiên, sau đó ông đã bán lại cổ phần của mình trong công ty và rời khỏi Apple.",Có,Có

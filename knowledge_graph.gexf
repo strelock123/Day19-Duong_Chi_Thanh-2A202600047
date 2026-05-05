@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-05-05">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="0" title="relation" type="string" />
+    </attributes>
+    <nodes>
+      <node id="OpenAI" label="OpenAI" />
+      <node id="Sam Altman" label="Sam Altman" />
+      <node id="Elon Musk" label="Elon Musk" />
+      <node id="2015" label="2015" />
+      <node id="AI" label="AI" />
+      <node id="Google" label="Google" />
+      <node id="Larry Page" label="Larry Page" />
+      <node id="Sergey Brin" label="Sergey Brin" />
+      <node id="1998" label="1998" />
+      <node id="Alphabet Inc" label="Alphabet Inc" />
+      <node id="Microsoft" label="Microsoft" />
+      <node id="Bill Gates" label="Bill Gates" />
+      <node id="Paul Allen" label="Paul Allen" />
+      <node id="Windows" label="Windows" />
+      <node id="Office" label="Office" />
+      <node id="Apple" label="Apple" />
+      <node id="Steve Jobs" label="Steve Jobs" />
+      <node id="Steve Wozniak" label="Steve Wozniak" />
+      <node id="Ronald Wayne" label="Ronald Wayne" />
+      <node id="1976" label="1976" />
+      <node id="iPhone" label="iPhone" />
+      <node id="Tesla" label="Tesla" />
+      <node id="2003" label="2003" />
+      <node id="electric vehicles" label="electric vehicles" />
+      <node id="Meta" label="Meta" />
+      <node id="Facebook" label="Facebook" />
+      <node id="Mark Zuckerberg" label="Mark Zuckerberg" />
+      <node id="2004" label="2004" />
+      <node id="Instagram" label="Instagram" />
+      <node id="WhatsApp" label="WhatsApp" />
+      <node id="Amazon" label="Amazon" />
+      <node id="Jeff Bezos" label="Jeff Bezos" />
+      <node id="1994" label="1994" />
+      <node id="retail services" label="retail services" />
+      <node id="cloud services" label="cloud services" />
+      <node id="Netflix" label="Netflix" />
+      <node id="Reed Hastings" label="Reed Hastings" />
+      <node id="Marc Randolph" label="Marc Randolph" />
+      <node id="1997" label="1997" />
+      <node id="streaming company" label="streaming company" />
+      <node id="Twitter" label="Twitter" />
+      <node id="Jack Dorsey" label="Jack Dorsey" />
+      <node id="Noah Glass" label="Noah Glass" />
+      <node id="Biz Stone" label="Biz Stone" />
+      <node id="Evan Williams" label="Evan Williams" />
+      <node id="2006" label="2006" />
+      <node id="Uber" label="Uber" />
+      <node id="Travis Kalanick" label="Travis Kalanick" />
+      <node id="Garrett Camp" label="Garrett Camp" />
+      <node id="2009" label="2009" />
+      <node id="ride-sharing company" label="ride-sharing company" />
+    </nodes>
+    <edges>
+      <edge source="OpenAI" target="Sam Altman" id="0">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="OpenAI" target="Elon Musk" id="1">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="OpenAI" target="2015" id="2">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="OpenAI" target="AI" id="3">
+        <attvalues>
+          <attvalue for="0" value="SPECIALIZES_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Google" target="Larry Page" id="4">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Google" target="Sergey Brin" id="5">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Google" target="1998" id="6">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Google" target="Alphabet Inc" id="7">
+        <attvalues>
+          <attvalue for="0" value="PARENT_COMPANY" />
+        </attvalues>
+      </edge>
+      <edge source="Microsoft" target="Bill Gates" id="8">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Microsoft" target="Paul Allen" id="9">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Microsoft" target="Windows" id="10">
+        <attvalues>
+          <attvalue for="0" value="DEVELOPED" />
+        </attvalues>
+      </edge>
+      <edge source="Microsoft" target="Office" id="11">
+        <attvalues>
+          <attvalue for="0" value="DEVELOPED" />
+        </attvalues>
+      </edge>
+      <edge source="Apple" target="Steve Jobs" id="12">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Apple" target="Steve Wozniak" id="13">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Apple" target="Ronald Wayne" id="14">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Apple" target="1976" id="15">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Apple" target="iPhone" id="16">
+        <attvalues>
+          <attvalue for="0" value="PRODUCES" />
+        </attvalues>
+      </edge>
+      <edge source="Tesla" target="Elon Musk" id="17">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Tesla" target="2003" id="18">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Tesla" target="electric vehicles" id="19">
+        <attvalues>
+          <attvalue for="0" value="SPECIALIZES_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Meta" target="Facebook" id="20">
+        <attvalues>
+          <attvalue for="0" value="FORMERLY_KNOWN_AS" />
+        </attvalues>
+      </edge>
+      <edge source="Meta" target="Mark Zuckerberg" id="21">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Meta" target="2004" id="22">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Meta" target="Instagram" id="23">
+        <attvalues>
+          <attvalue for="0" value="OWNS" />
+        </attvalues>
+      </edge>
+      <edge source="Meta" target="WhatsApp" id="24">
+        <attvalues>
+          <attvalue for="0" value="OWNS" />
+        </attvalues>
+      </edge>
+      <edge source="Amazon" target="Jeff Bezos" id="25">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Amazon" target="1994" id="26">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Amazon" target="retail services" id="27">
+        <attvalues>
+          <attvalue for="0" value="OFFERS" />
+        </attvalues>
+      </edge>
+      <edge source="Amazon" target="cloud services" id="28">
+        <attvalues>
+          <attvalue for="0" value="OFFERS" />
+        </attvalues>
+      </edge>
+      <edge source="Netflix" target="Reed Hastings" id="29">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Netflix" target="Marc Randolph" id="30">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Netflix" target="1997" id="31">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Netflix" target="streaming company" id="32">
+        <attvalues>
+          <attvalue for="0" value="TYPE" />
+        </attvalues>
+      </edge>
+      <edge source="Twitter" target="Jack Dorsey" id="33">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Twitter" target="Noah Glass" id="34">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Twitter" target="Biz Stone" id="35">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Twitter" target="Evan Williams" id="36">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Twitter" target="2006" id="37">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Uber" target="Travis Kalanick" id="38">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Uber" target="Garrett Camp" id="39">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_BY" />
+        </attvalues>
+      </edge>
+      <edge source="Uber" target="2009" id="40">
+        <attvalues>
+          <attvalue for="0" value="FOUNDED_IN" />
+        </attvalues>
+      </edge>
+      <edge source="Uber" target="ride-sharing company" id="41">
+        <attvalues>
+          <attvalue for="0" value="BUSINESS_TYPE" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,42 @@
+OpenAI, FOUNDED_BY, Sam Altman
+OpenAI, FOUNDED_BY, Elon Musk
+OpenAI, FOUNDED_IN, 2015
+OpenAI, SPECIALIZES_IN, AI
+Google, FOUNDED_BY, Larry Page
+Google, FOUNDED_BY, Sergey Brin
+Google, FOUNDED_IN, 1998
+Google, PARENT_COMPANY, Alphabet Inc
+Microsoft, FOUNDED_BY, Bill Gates
+Microsoft, FOUNDED_BY, Paul Allen
+Microsoft, DEVELOPED, Windows
+Microsoft, DEVELOPED, Office
+Apple, FOUNDED_BY, Steve Jobs
+Apple, FOUNDED_BY, Steve Wozniak
+Apple, FOUNDED_BY, Ronald Wayne
+Apple, FOUNDED_IN, 1976
+Apple, PRODUCES, iPhone
+Tesla, FOUNDED_BY, Elon Musk
+Tesla, FOUNDED_IN, 2003
+Tesla, SPECIALIZES_IN, electric vehicles
+Meta, FORMERLY_KNOWN_AS, Facebook
+Meta, FOUNDED_BY, Mark Zuckerberg
+Meta, FOUNDED_IN, 2004
+Meta, OWNS, Instagram
+Meta, OWNS, WhatsApp
+Amazon, FOUNDED_BY, Jeff Bezos
+Amazon, FOUNDED_IN, 1994
+Amazon, OFFERS, retail services
+Amazon, OFFERS, cloud services
+Netflix, FOUNDED_BY, Reed Hastings
+Netflix, FOUNDED_BY, Marc Randolph
+Netflix, FOUNDED_IN, 1997
+Netflix, TYPE, streaming company
+Twitter, FOUNDED_BY, Jack Dorsey
+Twitter, FOUNDED_BY, Noah Glass
+Twitter, FOUNDED_BY, Biz Stone
+Twitter, FOUNDED_BY, Evan Williams
+Twitter, FOUNDED_IN, 2006
+Uber, FOUNDED_BY, Travis Kalanick
+Uber, FOUNDED_BY, Garrett Camp
+Uber, FOUNDED_IN, 2009
+Uber, BUSINESS_TYPE, ride-sharing company
